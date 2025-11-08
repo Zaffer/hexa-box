@@ -90,70 +90,46 @@ shape = SubResource("BoxShape3D_body")
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.13154, 0)
 mesh = SubResource("BoxMesh_body")
 
-[node name="Leg1" type="StaticBody3D" parent="Body"]
-transform = Transform3D(0.707, -0.408, 0.577, 0, 0.816, 0.577, -0.707, -0.408, 0.577, 0.6, -0.3, -0.3)
-
-[node name="CollisionShape3D" type="CollisionShape3D" parent="Body/Leg1"]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 5.96046e-08, -0.325538, 0.653693)
+[node name="Leg1" type="CollisionShape3D" parent="Body"]
+transform = Transform3D(0.707107, -0.707107, 0, 0.707107, 0.707107, 0, 0, 0, 1, 1, 0, 0)
 shape = SubResource("CylinderShape3D_leg")
 
 [node name="MeshInstance3D" type="MeshInstance3D" parent="Body/Leg1"]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.163612, -0.420043, 0.787342)
 mesh = SubResource("CylinderMesh_leg")
 
-[node name="Leg2" type="StaticBody3D" parent="Body"]
-transform = Transform3D(-0.707, 0.408, 0.577, 0, 0.816, -0.577, -0.707, -0.408, -0.577, -0.6, -0.3, -0.3)
-
-[node name="CollisionShape3D" type="CollisionShape3D" parent="Body/Leg2"]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 5.96046e-08, -0.325538, -0.653693)
+[node name="Leg2" type="CollisionShape3D" parent="Body"]
+transform = Transform3D(0.707107, 0.707107, 0, -0.707107, 0.707107, 0, 0, 0, 1, -1, 0, 0)
 shape = SubResource("CylinderShape3D_leg")
 
 [node name="MeshInstance3D" type="MeshInstance3D" parent="Body/Leg2"]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.163612, -0.420043, -0.787342)
 mesh = SubResource("CylinderMesh_leg")
 
-[node name="Leg3" type="StaticBody3D" parent="Body"]
-transform = Transform3D(1, 0, 0, 0, 0.707, 0.707, 0, -0.707, 0.707, 0.6, -0.3, 0)
-
-[node name="CollisionShape3D" type="CollisionShape3D" parent="Body/Leg3"]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.449759, 0.800241)
+[node name="Leg3" type="CollisionShape3D" parent="Body"]
+transform = Transform3D(0.612372, -0.612372, -0.5, 0.707107, 0.707107, 0, 0.353553, -0.353553, 0.866025, 1, 0, 1)
 shape = SubResource("CylinderShape3D_leg")
 
 [node name="MeshInstance3D" type="MeshInstance3D" parent="Body/Leg3"]
-transform = Transform3D(-1, 6.18172e-08, -6.18172e-08, -6.18172e-08, 0, 1, 6.18172e-08, 1, 0, -1.2, 0.798839, -0.817082)
 mesh = SubResource("CylinderMesh_leg")
 
-[node name="Leg4" type="StaticBody3D" parent="Body"]
-transform = Transform3D(-1, 0, 0, 0, 0.707, -0.707, 0, -0.707, -0.707, -0.6, -0.3, 0)
-
-[node name="CollisionShape3D" type="CollisionShape3D" parent="Body/Leg4"]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.449759, -0.800241)
+[node name="Leg4" type="CollisionShape3D" parent="Body"]
+transform = Transform3D(0.612372, 0.612372, 0.5, -0.707107, 0.707107, 0, -0.353553, -0.353553, 0.866025, -1, 0, 1)
 shape = SubResource("CylinderShape3D_leg")
 
 [node name="MeshInstance3D" type="MeshInstance3D" parent="Body/Leg4"]
-transform = Transform3D(-1, -6.18172e-08, -6.18172e-08, 6.18172e-08, 0, -1, 6.18172e-08, -1, 0, -1.2, 0.798839, 0.817082)
 mesh = SubResource("CylinderMesh_leg")
 
-[node name="Leg5" type="StaticBody3D" parent="Body"]
-transform = Transform3D(0.707, -0.408, -0.577, 0, 0.816, -0.577, 0.707, 0.408, 0.577, 0.6, -0.3, 0.3)
-
-[node name="CollisionShape3D" type="CollisionShape3D" parent="Body/Leg5"]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 5.96046e-08, -0.325538, -0.653693)
+[node name="Leg5" type="CollisionShape3D" parent="Body"]
+transform = Transform3D(0.5, -0.5, 0.707107, 0.707107, 0.707107, 0, -0.5, 0.5, 0.707107, 1, 0, -1.09955)
 shape = SubResource("CylinderShape3D_leg")
 
 [node name="MeshInstance3D" type="MeshInstance3D" parent="Body/Leg5"]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.219013, -0.452043, -0.832597)
 mesh = SubResource("CylinderMesh_leg")
 
-[node name="Leg6" type="StaticBody3D" parent="Body"]
-transform = Transform3D(-0.707, 0.408, -0.577, 0, 0.816, 0.577, 0.707, 0.408, -0.577, -0.6, -0.3, 0.3)
-
-[node name="CollisionShape3D" type="CollisionShape3D" parent="Body/Leg6"]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 5.96046e-08, -0.325538, 0.653693)
+[node name="Leg6" type="CollisionShape3D" parent="Body"]
+transform = Transform3D(0.5, 0.5, -0.707107, -0.707107, 0.707107, 0, 0.5, 0.5, 0.707107, -1, 0, -1.09955)
 shape = SubResource("CylinderShape3D_leg")
 
 [node name="MeshInstance3D" type="MeshInstance3D" parent="Body/Leg6"]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.219013, -0.452043, 0.832597)
 mesh = SubResource("CylinderMesh_leg")
 
 [node name="Head" type="RigidBody3D" parent="."]
